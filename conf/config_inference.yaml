@@ -1,0 +1,4 @@
+path_model: './checkpoints/Attention/best_model.pth'
+path_args: './mmWave_args.yaml'
+path_save: './outputs/Samba'
+test_episode: '20220610130106'
